@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bugün Ne Pişirsem</string>
+    <string name="title_activity_main">Bugün Ne Pişirsem</string>
+    <string name="package_name">com.bugunnepisirsem.app</string>
+    <string name="custom_url_scheme">com.bugunnepisirsem.app</string>
+</resources>
