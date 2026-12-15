@@ -1,0 +1,6 @@
+{
+  "name": "Bugün Ne Pişirsem!",
+  "description": "Türk ve dünya mutfağından 330 adet tam ölçülü yemek, tatlı, meze ve salata tarifi, yapılış adımları ve kalori rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

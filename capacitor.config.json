@@ -1,0 +1,8 @@
+{
+  "appId": "com.bugunnepisirsem.app",
+  "appName": "Bugün Ne Pişirsem",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
