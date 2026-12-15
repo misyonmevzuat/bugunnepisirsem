@@ -29,7 +29,7 @@ jobs:
           npm run build
 
       - name: Android Klasorunu Olustur
-        run: npx cap add android
+        run: npx cap sync android
 
       - name: AAB Paketi Olustur
         run: |
