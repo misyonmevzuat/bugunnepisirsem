@@ -34,7 +34,7 @@ jobs:
       - name: AAB Paketi Olustur
         run: |
           cd android
-          ./gradlew bundleRelease
+          chmod +x gradlew && ./gradlew bundleRelease
 
       - name: AAB Dosyasini Indirilebilir Yap
         uses: actions/upload-artifact@v4
